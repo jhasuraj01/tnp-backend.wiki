@@ -35,3 +35,7 @@
 - [ ] Event Notification:
    - [ ] Publish event notification for workshops, seminars, or guest lectures
    - [ ] view upcoming events and register to attend
+
+- [ ] Placement Track:
+   - [ ] Placement and Internship track record of each student
+   - [ ] Total Placements and Internships provided by each company
